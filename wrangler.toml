@@ -1,0 +1,20 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+name = "j1k-provenance-api"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+routes = [
+  { pattern = "provenance-api.java1kind.xyz/*", zone_name = "java1kind.xyz" }
+]
+
+# Shared D1: account free-tier limit (10 databases) reached, dedicated
+# j1k-provenance-api creation failed (CF error 7406). This platform shares
+# j1k-ai-bridge with ALL tables prefixed provenance_api_ (see REPORT.md).
+[[d1_databases]]
+binding = "DB"
+database_name = "j1k-ai-bridge"
+database_id = "58d33597-3961-4ebb-9952-b5b03ff490b4"
+
+[vars]
+PLATFORM = "provenance-api"
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.

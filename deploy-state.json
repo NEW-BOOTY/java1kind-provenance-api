@@ -1,0 +1,15 @@
+{
+  "slug": "provenance-api",
+  "host": "provenance-api.java1kind.xyz",
+  "url": "https://provenance-api.java1kind.xyz/",
+  "worker": "j1k-provenance-api",
+  "storage": "shared-d1-prefixed-tables",
+  "d1_name": "j1k-ai-bridge",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "table_prefix": "provenance_api_",
+  "d1_note": "Dedicated j1k-provenance-api creation blocked: account free-tier limit 10 databases (CF error 7406). Sharing j1k-ai-bridge with provenance_api_-prefixed tables per orchestrator update; no D1 deleted.",
+  "route_id": "ff46680a45e0444b9652ac1d52f7d0f4",
+  "pattern": "provenance-api.java1kind.xyz/*",
+  "dns_id": "4a46ace765ed7cbb025c35a8b680a0c7",
+  "dns_type": "AAAA"
+}
